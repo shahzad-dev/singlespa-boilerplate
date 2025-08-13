@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Root Config</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: localhost:*; script-src 'unsafe-inline' 'unsafe-eval' https: localhost:*; connect-src https: localhost:* ws://localhost:*; style-src 'unsafe-inline' https:; object-src 'none';">
+  <!-- SystemJS import map -->
+  <script type="systemjs-importmap">
+    {
+      "imports": {
+        "@my-org/root-config": "http://localhost:9000/my-org-root-config.js",
+        "@my-org/app": "http://localhost:9001/my-org-app.js"
+      }
+    }
+  </script>
+
+  <!-- SystemJS core loader (only script needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.1/dist/system.min.js"></script>
+</head>
+<body>
+  <noscript>
+    You need to enable JavaScript to run this app.
+  </noscript>
+  <main></main>
+  <script>
+    // Start the application after SystemJS is ready
+    System.import('@my-org/root-config').catch(console.error);
+  </script>
+
+</body>
+</html>

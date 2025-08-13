@@ -1,0 +1,40 @@
+<single-spa-router>
+  <!--
+
+    This is the single-spa Layout Definition for your microfrontends.
+    See https://single-spa.js.org/docs/layout-definition/ for more information.
+
+  -->
+
+  <!-- Example layouts you might find helpful:
+
+  <nav>
+    <application name="@org/navbar"></application>
+  </nav>
+  <route path="settings">
+    <application name="@org/settings"></application>
+  </route>
+
+  -->
+
+  <main>
+    <route path="app">
+      <application name="@my-org/app"></application>
+    </route>
+    <route default>
+      <div id="welcome-content">
+        <div style="text-align: center; padding: 40px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+          <h1 style="color: #2c3e50; margin-bottom: 20px;">🚀 Single-SPA Application</h1>
+          <p style="color: #7f8c8d; font-size: 18px; margin-bottom: 30px;">Welcome to your micro-frontend architecture!</p>
+          <div style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; margin: 20px auto; max-width: 600px;">
+            <h3 style="color: #495057; margin-bottom: 15px;">🎯 Available Routes:</h3>
+            <ul style="list-style: none; padding: 0;">
+              <li style="margin: 10px 0;"><a href="/app" style="color: #007bff; text-decoration: none; font-weight: 500;">📱 /app - React Application</a></li>
+            </ul>
+          </div>
+          <p style="color: #6c757d; font-size: 14px; margin-top: 30px;">Built with Single-SPA + React 19 + TypeScript</p>
+        </div>
+      </div>
+    </route>
+  </main>
+</single-spa-router>

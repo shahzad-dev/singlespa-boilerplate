@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Micro-Frontend - Standalone</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        .status {
+            color: #4caf50;
+            font-weight: bold;
+        }
+        .link {
+            color: #ffeb3b;
+            text-decoration: none;
+        }
+        .link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 React Micro-Frontend</h1>
+        <p class="status">✅ Status: Running Successfully!</p>
+        
+        <h2>📱 Development Info</h2>
+        <ul>
+            <li><strong>Bundle URL:</strong> <a href="/my-org-app.js" class="link">http://localhost:9001/my-org-app.js</a></li>
+            <li><strong>Port:</strong> 9001</li>
+            <li><strong>Framework:</strong> React 19 with TypeScript</li>
+        </ul>
+
+        <h2>🔗 Integration</h2>
+        <p>This micro-frontend is designed to run within Single-SPA:</p>
+        <ul>
+            <li><strong>Root Application:</strong> <a href="http://localhost:9000" class="link">http://localhost:9000</a></li>
+            <li><strong>Integrated View:</strong> <a href="http://localhost:9000/app" class="link">http://localhost:9000/app</a></li>
+        </ul>
+
+        <h2>📋 Next Steps</h2>
+        <ol>
+            <li>Visit the <a href="http://localhost:9000" class="link">root application</a> to see the full Single-SPA setup</li>
+            <li>Navigate to <a href="http://localhost:9000/app" class="link">/app route</a> to see this React component integrated</li>
+        </ol>
+    </div>
+</body>
+</html>

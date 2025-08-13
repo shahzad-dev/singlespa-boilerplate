@@ -1,0 +1,29 @@
+{
+  "name": "@my-org/app",
+  "version": "1.0.0",
+  "description": "React 19 microfrontend for Single-SPA",
+  "author": "Shahzad T.",
+  "scripts": {
+    "start": "webpack serve",
+    "build": "webpack --mode=production",
+    "build:types": "tsc"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "single-spa": "^5.9.3",
+    "single-spa-react": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.5.2",
+    "typescript": "^4.3.5",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.0.0"
+  }
+}
